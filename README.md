@@ -1,13 +1,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
-  <img alt="Aagam Bothara. A token race: vllm serve at 651 tokens per second versus rigtune at 1,136 on an A100." src="header-light.svg" width="100%">
+  <img alt="Aagam Bothara. A trace of GET /aagam: backend at Brillio, cloud at UIC, rigtune for LLM inference, GPU energy research, hackathon wins, and fantasy, comics and games. 200 OK: open to MLOps, cloud and SDE roles from June 2027." src="header-light.svg" width="100%">
 </picture>
 
-Hi, I'm Aagam. I work on the unglamorous part of AI that decides your bill: how fast a GPU serves tokens, and how much electricity each one burns. I'm an MS CS student at UIC and a researcher in the SPEAR Lab, and most of my projects start the same way. Someone says a setting is faster, and I go measure it.
+Hi, I'm Aagam. I've shipped backend services in production, built cloud pipelines on AWS, and these days I mostly argue with GPUs. I'm an MS CS student at UIC (May 2027) and a researcher in the SPEAR Lab. Most of my projects start the same way: someone says a setting is faster, and I go measure it.
 
 ### Things my benchmarks taught me
 
-**The fastest serving flags depend on the GPU.** Different model, different card, different winner. So I built [rigtune](https://github.com/Aagam-Bothara/rigtune), which measures instead of guessing. That's the race up top.
+**The fastest serving flags depend on the GPU.** Different model, different card, different winner. So I built [rigtune](https://github.com/Aagam-Bothara/rigtune), which measures instead of guessing. On an A100 it served 74% more tokens per second than the same command without it.
 
 **A cached token is almost free.** It costs under 0.4% of the energy of recomputing it. APIs charge you about 10%. ([prefix-cache-energy](https://github.com/Aagam-Bothara/prefix-cache-energy))
 
@@ -51,4 +51,17 @@ Hi, I'm Aagam. I work on the unglamorous part of AI that decides your bill: how 
 - **Brillio**: microservices handling 500K+ requests a day across 5 services, 12+ zero-downtime releases, Kafka, GraphQL and Redis rate limiting.
 - **Work4Flow**: built agentic knowledge-base generation on ServiceNow and cut latency by about 50%.
 - [**Joule**](https://github.com/Aagam-Bothara/Joule): TypeScript agent runtime with 1,442 passing tests. Runs the real check before trusting an agent.
--
+- [**RAG Reliability Engine**](https://github.com/Aagam-Bothara/rag-reliability-engine): FastAPI service with hybrid FAISS + BM25 retrieval and a gate that answers, asks or abstains.
+
+</details>
+
+### Side quests
+
+- Won the Smart India Hackathon 2022, a national competition, with a handwritten text recognition system.
+- Built BrainHook, a learning game where you collect artifacts while working through DSA problems.
+
+### Say hi
+
+Open to full-time MLOps, cloud and SDE roles from June 2027. I reply faster than a cold vLLM start.
+
+[aagambothara.io](https://aagambothara.io) &nbsp;&nbsp; [LinkedIn](https://linkedin.com/in/aagambothara) &nbsp;&nbsp; [aboth@uic.edu](mailto:aboth@uic.edu)
