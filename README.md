@@ -64,4 +64,4 @@ Hi, I'm Aagam. I've shipped backend services in production, built cloud pipeline
 
 Open to full-time MLOps, cloud and SDE roles from June 2027. I reply faster than a cold vLLM start.
 
-[aagambothara.io](https://aagambothara.io) &nbsp;&nbsp; [LinkedIn](https://linkedin.com/in/aagambothara) &nbsp;&nbsp; [aboth@uic.edu](mailto:aboth@uic.edu)
+[aagambothara.io](https://aagambothara.io) &nbsp;&nbsp; [LinkedIn]((https://www.linkedin.com/in/aagam-sachin-bothara/) &nbsp;&nbsp; [aboth@uic.edu](mailto:aboth@uic.edu)
