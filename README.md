@@ -1,5 +1,5 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg(1)">
   <img alt="Aagam Bothara. A trace of GET /aagam: backend at Brillio, cloud at UIC, rigtune for LLM inference, GPU energy research, hackathon wins, and fantasy, comics and games. 200 OK: open to MLOps, cloud and SDE roles from June 2027." src="header-light.svg" width="100%">
 </picture>
 
