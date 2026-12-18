@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg(1)">
-  <img alt="Aagam Bothara. A trace of GET /aagam: backend at Brillio, cloud at UIC, rigtune for LLM inference, GPU energy research, hackathon wins, and fantasy, comics and games. 200 OK: open to MLOps, cloud and SDE roles from June 2027." src="header-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="header-dark%20(1).svg">
+  <img alt="Aagam Bothara. A trace of GET /aagam: backend at Brillio, cloud at UIC, rigtune for LLM inference, GPU energy research, hackathon wins, and fantasy, comics and games. 200 OK: open to MLOps, cloud and SDE roles from June 2027." src="header-light%20(1).svg" width="100%">
 </picture>
 
 Hi, I'm Aagam. I've shipped backend services in production, built cloud pipelines on AWS, and these days I mostly argue with GPUs. I'm an MS CS student at UIC (May 2027) and a researcher in the SPEAR Lab. Most of my projects start the same way: someone says a setting is faster, and I go measure it.
